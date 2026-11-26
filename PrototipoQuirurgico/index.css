@@ -120,7 +120,10 @@ kbd { font: inherit; font-size: 10px; border: 1px solid var(--line); background:
 .quick-card strong { font-size: 10px; margin-bottom: 4px; }
 .quick-card small { font-size: 8px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .quick-card svg:last-child { color: #9aabb3; }
+<<<<<<< HEAD
 .admission-step { margin-bottom: 14px; }
+=======
+>>>>>>> refactor/extract-components
 .choice-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
 .choice { display: flex; align-items: center; gap: 11px; text-align: left; border: 1px solid var(--line); background: var(--surface); color: var(--ink-soft); border-radius: 8px; padding: 13px; cursor: pointer; }
 .choice:hover, .choice.active { border-color: var(--primary); background: var(--primary-soft); color: var(--primary-dark); }
@@ -130,11 +133,14 @@ kbd { font: inherit; font-size: 10px; border: 1px solid var(--line); background:
 .choice strong { font-size: 11px; }
 .choice small { font-size: 9px; margin-top: 3px; color: var(--ink-soft); }
 .patient-search-result { max-width: 680px; }
+<<<<<<< HEAD
 .selected-patient { display: flex; align-items: center; gap: 10px; padding: 12px; margin-top: 12px; border: 1px solid var(--line); border-radius: 8px; background: #fbfdfe; }
 .selected-patient > div { flex: 1; }
 .selected-patient strong, .selected-patient small { display: block; }
 .selected-patient strong { font-size: 11px; }
 .selected-patient small { font-size: 9px; color: var(--ink-soft); margin-top: 4px; }
+=======
+>>>>>>> refactor/extract-components
 .success-panel { display: flex; align-items: center; gap: 15px; padding: 28px; }
 .success-panel > div:nth-child(2) { flex: 1; }
 .success-panel p { margin-bottom: 0; }
