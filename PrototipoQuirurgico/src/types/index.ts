@@ -17,7 +17,9 @@ export type IconName =
   | "sparkles"
   | "close"
   | "check"
-  | "user";
+  | "user"
+  | "edit"
+  | "trash";
 
 export type Tone = "info" | "success" | "warning" | "danger" | "neutral";
 
@@ -36,6 +38,15 @@ export interface NavItem {
   label: string;
   icon: IconName;
   path: string;
+}
+
+export interface Admission {
+  date: string;
+  patient: string;
+  description: string;
+  service: string;
+  urgency: string;
+  status: string;
 }
 
 export type QuickAction = [IconName, string, string, string];

@@ -23,6 +23,8 @@ const iconPaths: Record<IconName, React.ReactNode> = {
   close: <><path d="M6 6l12 12M18 6 6 18" /></>,
   check: <><path d="m5 12 4 4L19 6" /></>,
   user: <><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></>,
+  edit: <><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></>,
+  trash: <><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6" /></>,
 };
 
 export function Icon({ name, size = 18 }: { name: IconName; size?: number }) {

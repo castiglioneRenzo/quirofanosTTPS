@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 import { Dashboard } from "@/views/dashboard/Dashboard";
+import { AdmissionsList } from "@/views/admissions/AdmissionsList";
+import { NewAdmission } from "@/views/admissions/NewAdmission";
 import { PatientsList } from "@/views/patients/PatientsList";
 import { PatientForm } from "@/views/patients/PatientForm";
 import { PatientDetail } from "@/views/patients/PatientDetail";
@@ -31,6 +33,8 @@ export interface AppRoute {
 export const routes: AppRoute[] = [
   { path: "/", render: () => <Dashboard /> },
   { path: "/dashboard", render: () => <Dashboard /> },
+  { path: "/ingresos", render: () => <AdmissionsList /> },
+  { path: "/ingresos/nuevo", render: () => <NewAdmission /> },
   { path: "/pacientes", render: () => <PatientsList /> },
   { path: "/pacientes/nuevo", render: () => <PatientForm /> },
   { path: "/pacientes/lista-espera", render: () => <PatientsList waiting /> },
@@ -40,6 +44,7 @@ export const routes: AppRoute[] = [
   { path: /^\/pacientes\/\d+$/, render: () => <PatientDetail /> },
   { path: "/cirugias", render: () => <SurgeriesList /> },
   { path: "/cirugias/nueva", render: () => <SurgeryWizard /> },
+  { path: /^\/cirugias\/\d+\/editar$/, render: () => <SurgeryWizard edit /> },
   { path: /^\/cirugias\/\d+\/evolucion$/, render: () => <Evolution /> },
   { path: /^\/cirugias\/\d+\/alta$/, render: () => <Discharge /> },
   { path: /^\/cirugias\/\d+\/epicrisis$/, render: () => <Epicrisis /> },
