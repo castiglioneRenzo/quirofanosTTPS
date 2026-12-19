@@ -24,3 +24,5 @@ npm run dev
 Luego abrir <http://localhost:5173>. La pantalla inicial es el login; el botón **Ingresar** lleva al dashboard sin validar credenciales.
 
 Otros comandos: `npm run build` (compila TypeScript y genera el build en `dist/`), `npm run preview` (sirve localmente ese build) y `npm run typecheck` (verifica tipos sin emitir archivos).
+
+ssh keys test
